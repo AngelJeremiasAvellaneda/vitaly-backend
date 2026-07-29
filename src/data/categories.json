@@ -1,0 +1,47 @@
+[
+  {
+    "_id": "c_health",
+    "title": "Salud",
+    "color": "#1AC4A9"
+  },
+  {
+    "_id": "c_work",
+    "title": "Trabajo",
+    "color": "#8EA6DB"
+  },
+  {
+    "_id": "c_family",
+    "title": "Familia",
+    "color": "#FAE89C"
+  },
+  {
+    "_id": "c_1769997271531",
+    "title": "Prueba",
+    "color": "#A3E635"
+  },
+  {
+    "_id": "c_1769997400585",
+    "title": "Prueba",
+    "color": "#A3E635"
+  },
+  {
+    "_id": "c_1769997445280",
+    "title": "Prueba",
+    "color": "#A3E635"
+  },
+  {
+    "_id": "c_1769997467208",
+    "title": "Prueba",
+    "color": "#A3E635"
+  },
+  {
+    "_id": "c_1769997489440",
+    "title": "Prueba",
+    "color": "#A3E635"
+  },
+  {
+    "_id": "c_1769998177129",
+    "title": "Prueba",
+    "color": "#A3E635"
+  }
+]
