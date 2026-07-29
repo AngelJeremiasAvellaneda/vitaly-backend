@@ -20,7 +20,7 @@ import {
 } from "../lib/db-extended";
 import { optionalAuth, mapClerkIdToUUID } from "../middleware/auth";
 import { ErrorCode } from "../middleware/response";
-import { supabase, getServiceRoleClient } from "../lib/supabase";
+import { getSupabase, getServiceRoleClient } from "../lib/supabase";
 
 const router = Router();
 

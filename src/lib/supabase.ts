@@ -76,5 +76,5 @@ export function getServiceRoleClient(): SupabaseClient | null {
   return serviceRoleClient;
 }
 
-// Export legacy name for backwards compatibility
-export const supabase = getSupabase();
+// No exportamos supabase directo para evitar crash al importar sin env vars
+// Usa getSupabase() o getServiceRoleClient() en su lugar
